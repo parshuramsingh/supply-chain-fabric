@@ -1,0 +1,29 @@
+name: test-network
+version: "2.0.0"
+caliper:
+  blockchain: fabric
+channels:
+  mychannel:
+    created: true
+    orderers:
+      - orderer.example.com
+    peers:
+      peer0.org1.example.com:
+        eventSource: true
+organizations:
+  Org1:
+    mspid: Org1MSP
+    peers:
+      - peer0.org1.example.com
+    certificateAuthorities:
+      - ca.org1.example.com
+orderers:
+  orderer.example.com:
+    url: grpc://localhost:7050
+peers:
+  peer0.org1.example.com:
+    url: grpc://localhost:7051
+certificateAuthorities:
+  ca.org1.example.com:
+    url: http://localhost:7054
+    caName: ca.org1.example.com

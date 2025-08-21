@@ -1,0 +1,11 @@
+{
+  "name": "supplychain-benchmarks",
+  "version": "1.0.0",
+  "description": "Caliper benchmark config for Fabric Supply Chain",
+  "scripts": {
+    "bench": "npx caliper launch manager --caliper-workspace . --caliper-benchconfig caliper-bench.yaml --caliper-networkconfig caliper-network.yaml"
+  },
+  "dependencies": {
+    "@hyperledger/caliper-cli": "^0.6.0"
+  }
+}

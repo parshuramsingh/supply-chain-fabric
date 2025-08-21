@@ -1,0 +1,19 @@
+{
+  "name": "supplychain-application",
+  "version": "1.0.0",
+  "description": "Node.js backend for Fabric Supply Chain Tracker",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "Apache-2.0",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.3",
+    "fabric-ca-client": "^2.2.20",
+    "fabric-network": "^2.2.20",
+    "fs-extra": "^11.2.0",
+    "morgan": "^1.10.0",
+    "yaml": "^2.3.4"
+  }
+}

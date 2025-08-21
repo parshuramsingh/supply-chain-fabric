@@ -1,0 +1,23 @@
+test:
+  name: supplychain-benchmark
+  description: Basic performance test for supplychain chaincode
+  workers:
+    type: local
+    number: 1
+  rounds:
+    - label: add
+      txNumber: 50
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 5
+      workload:
+        module: ./workloads/add.js
+    - label: read
+      txNumber: 50
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 5
+      workload:
+        module: ./workloads/read.js
