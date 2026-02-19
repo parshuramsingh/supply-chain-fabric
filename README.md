@@ -8,7 +8,7 @@ A production-style **Hyperledger Fabric** sample that tracks products across a s
 - **Caliper benchmarking** scaffolding
 - One-command deployment against the official **Fabric Test Network**
 
-> Targeted for recruiters: Fabric CA, Chaincode, Fabric SDK, Caliper ✔
+
 
 ---
 
